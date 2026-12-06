@@ -1,1 +1,1 @@
-# EnjoyNote2
+# Edu.game by.Enjoy
